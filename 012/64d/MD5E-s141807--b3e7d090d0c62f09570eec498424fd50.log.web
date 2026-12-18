@@ -1,0 +1,4 @@
+1797564245s 1 https://dandiarchive.s3.amazonaws.com/zarr/dbc64cd3-5033-4d77-8a0d-c69887984571/prd/bof_time/c/1?versionId=naEJuNr3XHYBr0UFfvPFL5xNqDMFsXDZ
+1797564245s 1 https://api.dandiarchive.org/api/zarr/dbc64cd3-5033-4d77-8a0d-c69887984571/files?prefix=prd%2Fbof_time%2Fc%2F1&download=true
+1797564245s 1 https://dandiarchive.s3.amazonaws.com/zarr/dbc64cd3-5033-4d77-8a0d-c69887984571/prd/eof_time/c/1?versionId=RGZ60S3SOHCCSsrLqoD0Rnq.L6cUbTU_
+1797564245s 1 https://api.dandiarchive.org/api/zarr/dbc64cd3-5033-4d77-8a0d-c69887984571/files?prefix=prd%2Feof_time%2Fc%2F1&download=true
